@@ -255,3 +255,7 @@ The service is a single Docker image that needs PostgreSQL and Redis (`DATABASE_
 - **Analytics endpoint:** it loads all click rows for a link and sorts them in memory, which slows down for very popular links.
 - **Custom codes:** custom codes are not reserved against future counter values, so a 4-character custom code could later collide with a generated one. The unique constraint rejects it.
 - **Benchmark scope:** the recorded run used a single machine and the Windows port of Redis 5. There is no benchmark yet against the Docker Compose stack or across multiple hosts.
+
+## License
+
+[MIT](LICENSE) © 2026 B. Charan Kumar Reddy
